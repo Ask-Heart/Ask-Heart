@@ -7,9 +7,9 @@
 <p>以工程化思维打造稳定、可扩展、智能化的产品</p>
 
 <p>
-  <img src="https://img.shields.io/badge/全栈开发-Frontend%20%2F%20Backend-06b6d4?style=for-the-badge&labelColor=111827" alt="全栈开发：前端与后端" />
-  <img src="https://img.shields.io/badge/系统架构-Scalable%20%26%20Reliable-8b5cf6?style=for-the-badge&labelColor=111827" alt="可扩展且可靠的系统架构" />
-  <img src="https://img.shields.io/badge/AI%20Engineering-LLM%20%2F%20RAG%20%2F%20Agents-0891b2?style=for-the-badge&labelColor=111827" alt="AI 工程：LLM、RAG 与智能体" />
+  <img src="https://img.shields.io/badge/FULL--STACK-Frontend%20%2F%20Backend-06b6d4?style=for-the-badge&logo=react&logoColor=white&labelColor=111827" alt="Full-stack development" />
+  <img src="https://img.shields.io/badge/ARCHITECTURE-Scalable%20%26%20Reliable-8b5cf6?style=for-the-badge&logo=kubernetes&logoColor=white&labelColor=111827" alt="Scalable and reliable architecture" />
+  <img src="https://img.shields.io/badge/AI%20ENGINEERING-LLM%20%2F%20RAG%20%2F%20Agents-0891b2?style=for-the-badge&logo=openai&logoColor=white&labelColor=111827" alt="AI engineering: LLM, RAG and agents" />
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ask--Heart-111827?style=flat&logo=github&logoColor=white)](https://github.com/Ask-Heart)
