@@ -4,7 +4,7 @@
 
 ### 高级全栈工程师 · 高并发系统 · AI 应用开发
 
-<p>以工程化思维打造稳定、可扩展、智能化的产品</p>
+> 把复杂系统做得可靠，把 AI 能力做成真正有用的产品。
 
 <p>
   <img src="https://img.shields.io/badge/FULL--STACK-Frontend%20%2F%20Backend-06b6d4?style=for-the-badge&logo=react&logoColor=white&labelColor=111827" alt="Full-stack development" />
@@ -18,15 +18,20 @@
 
 ---
 
-## `> whoami`
+## `> about-me`
 
-专注于构建**高质量、高可用、可持续演进**的软件系统。具备前后端全栈视角，关注从用户体验、服务架构到数据与基础设施的完整链路；也在积极探索大语言模型如何转化为真正可用的产品能力。
+我是 Ask-Heart，关注软件从**用户体验、服务架构到数据与基础设施**的完整交付。喜欢把复杂问题拆解成清晰、可靠、易演进的系统；也持续探索如何将大语言模型能力融入真实产品，而不止于 Demo。
 
 ```text
-领域       全栈工程 / 分布式系统 / AI 应用工程
-关注       高并发与高可用 · 性能优化 · 架构演进 · 工程效率
-理念       Keep it reliable. Make it scalable. Ship with impact.
+正在关注   高并发与分布式系统 · 全栈产品工程 · AI 应用工程
+工程理念   Keep it reliable. Make it scalable. Ship with impact.
 ```
+
+## `> projects`
+
+### [Java AI Docs](https://github.com/Ask-Heart/javaai-docs)
+
+围绕 Java AI 开发整理实践文档，包含 Spring AI 与 DeepSeek 相关内容。
 
 ## `> expertise --map`
 
@@ -98,33 +103,7 @@
 04  用 AI 放大工程能力，而不是制造新的黑箱
 ```
 
-## `> what-i-build`
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-### ⚡ 高并发服务
-
-面向真实业务场景，设计可扩展、可观测、具备韧性的服务架构。
-
-</td>
-<td align="center" width="33%">
-
-### 🧩 全栈产品
-
-连接直观的前端体验与稳定的后端能力，打通完整交付链路。
-
-</td>
-<td align="center" width="33%">
-
-### ✨ AI 应用
-
-将 LLM、RAG 与 Agent 工作流转化为可用、可评估的产品能力。
-
-</td>
-</tr>
-</table>
+---
 
 <div align="center">
 
