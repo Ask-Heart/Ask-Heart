@@ -1,17 +1,15 @@
 <div align="center">
 
-# 👋 Hi, I'm Ask-Heart
+# 👋 你好，我是 Ask-Heart
 
 ### 高级全栈工程师 · 高并发系统 · AI 应用开发
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=720&lines=Build+reliable+systems+that+scale.;从高并发架构到智能+AI+应用，持续创造价值。;Frontend+%2B+Backend+%2B+AI+Engineering" alt="Typing intro" />
-</p>
+<p>以工程化思维打造稳定、可扩展、智能化的产品</p>
 
 <p>
-  <img src="https://img.shields.io/badge/Focus-Scalable%20Systems-06b6d4?style=for-the-badge&logo=target&logoColor=white" alt="Focus: scalable systems" />
-  <img src="https://img.shields.io/badge/Building-AI%20Products-8b5cf6?style=for-the-badge&logo=openai&logoColor=white" alt="Building AI products" />
-  <img src="https://komarev.com/ghpvc/?username=Ask-Heart&style=for-the-badge&color=0e7490&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/badge/全栈开发-Frontend%20%2F%20Backend-06b6d4?style=for-the-badge&labelColor=111827" alt="全栈开发：前端与后端" />
+  <img src="https://img.shields.io/badge/系统架构-Scalable%20%26%20Reliable-8b5cf6?style=for-the-badge&labelColor=111827" alt="可扩展且可靠的系统架构" />
+  <img src="https://img.shields.io/badge/AI%20Engineering-LLM%20%2F%20RAG%20%2F%20Agents-0891b2?style=for-the-badge&labelColor=111827" alt="AI 工程：LLM、RAG 与智能体" />
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ask--Heart-111827?style=flat&logo=github&logoColor=white)](https://github.com/Ask-Heart)
@@ -100,18 +98,33 @@
 04  用 AI 放大工程能力，而不是制造新的黑箱
 ```
 
-## `> github --overview`
+## `> what-i-build`
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ask-Heart&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=8b5cf6&text_color=c9d1d9&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ask-Heart&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9" alt="Top languages" />
-</div>
+<table>
+<tr>
+<td align="center" width="33%">
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Ask-Heart&hide_border=true&background=0D1117&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
-</div>
+### ⚡ 高并发服务
 
----
+面向真实业务场景，设计可扩展、可观测、具备韧性的服务架构。
+
+</td>
+<td align="center" width="33%">
+
+### 🧩 全栈产品
+
+连接直观的前端体验与稳定的后端能力，打通完整交付链路。
+
+</td>
+<td align="center" width="33%">
+
+### ✨ AI 应用
+
+将 LLM、RAG 与 Agent 工作流转化为可用、可评估的产品能力。
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
